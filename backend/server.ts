@@ -5,7 +5,7 @@ import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 
 const app = express();
-const puerto = 3002;
+const puerto = Number(process.env.PORT ?? 3002);
 
 app.get("/api/salud", (_req, res) => {
   res.json({ mensaje: "La API de la tienda funciona" });
