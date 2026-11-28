@@ -1,0 +1,9 @@
+
+node_modules/
+dist/
+.next/
+.angular/
+.env
+.env.*
+!.env.example
+/backend/server.js
