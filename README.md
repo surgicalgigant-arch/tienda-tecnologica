@@ -54,7 +54,8 @@ El cliente puede registrarse, iniciar sesión, agregar productos al carrito, con
 
 
 <img width="366" height="402" alt="image" src="https://github.com/user-attachments/assets/bc766497-5326-4e2e-9ba9-f6bccdc72c1b" />
-
+video de demostracion:
+https://youtu.be/kpqWgAJNSh4
 
 
 ## Prueba de integración
