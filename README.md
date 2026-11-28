@@ -52,6 +52,11 @@ Tienda: http://localhost:3000
 
 El cliente puede registrarse, iniciar sesión, agregar productos al carrito, confirmar un pedido y consultar su historial.
 
+
+<img width="366" height="402" alt="image" src="https://github.com/user-attachments/assets/bc766497-5326-4e2e-9ba9-f6bccdc72c1b" />
+
+
+
 ## Prueba de integración
 
 1. Desde la tienda, registra un pedido con una cuenta de cliente.
